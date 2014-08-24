@@ -43,3 +43,13 @@ This parses into:
 ![](https://raw.githubusercontent.com/aishack/aishack/master/original/wiki/box-success.png)
 ![](https://raw.githubusercontent.com/aishack/aishack/master/original/wiki/box-warn.png)
 ![](https://raw.githubusercontent.com/aishack/aishack/master/original/wiki/error-box.png)
+
+### Images with captions
+Add images the usual markdown way. In the next line, add a `: <caption>` to create a caption
+
+    ![The neighbors while computing canny edges](/static/img/tut-possible-neighbors.jpg)
+    : Possible directions of an edge
+
+This parses into:
+
+![](https://raw.githubusercontent.com/aishack/aishack/master/original/wiki/image-caption.png)
