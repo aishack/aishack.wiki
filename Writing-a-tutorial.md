@@ -29,5 +29,4 @@ Most of the fields are self explanatory.
 * `part`: Required if `series` is set to something. It lets you specify the order of the tutorial.
 
 ## Writing the tutorial
-The tutorial needs to be a markdown document. There are some additional tags that are available.
-
+The tutorial needs to be a markdown document. There are some additional tags that are available. You can look at those here: [Markdown for tutorials](https://github.com/aishack/aishack/wiki/Markdown-for-tutorials)
