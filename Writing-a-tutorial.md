@@ -40,6 +40,6 @@ You can highlight bits of information with the following three tags: `tut-succes
 
 This parses into:
 
-![](/original/wiki/box-success.png)
-![](/original/wiki/box-warn.png)
-![](/original/wiki/error-box.png)
+![](https://raw.githubusercontent.com/aishack/aishack/master/original/wiki/box-success.png)
+![](https://raw.githubusercontent.com/aishack/aishack/master/original/wiki/box-warn.png)
+![](https://raw.githubusercontent.com/aishack/aishack/master/original/wiki/error-box.png)
