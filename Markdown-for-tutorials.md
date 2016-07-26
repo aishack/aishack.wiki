@@ -22,3 +22,6 @@ Add images the usual markdown way. In the next line, add a `: <caption>` to crea
 This parses into:
 
 ![](https://raw.githubusercontent.com/aishack/aishack/master/original/wiki/image-caption.png)
+
+### Latex mode
+Full latex support is available to help write complex mathematical equations. In-line math mode should look like: $x = e^7 + 3$ and Text mode should be used with @\begin{align*}x &= 5\end{align*}@.
